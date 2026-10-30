@@ -1,6 +1,6 @@
 ## 1 Vollbeleg
 
-Ein sogenannter *Vollbeleg* wird immer dann benötigt, wenn eine Quelle das erste mal im Dokument zitiert wird. Standardmäßig wird jede eingefügte Quellenangabe als Vollbeleg ausgegeben. Demnach können Sie ihre Quellenangabe wie gewohnt durch Klick auf "Zitat einfügen" vornehmen. (*siehe Abb. 1 & 2*)
+Ein sogenannter *Vollbeleg* wird immer dann benötigt, wenn eine Quelle das erste mal im Dokument zitiert wird. Standardmäßig wird jede eingefügte Quellenangabe als Vollbeleg ausgegeben. Demnach können Sie Ihre Quellenangabe wie gewohnt durch Klick auf "Zitat einfügen" vornehmen. (*siehe Abb. 1 & 2*)
 
 <p align="center">
 <img width="680" alt="MS Word Zitat einfügen" src="https://github.com/user-attachments/assets/4af21b8f-5b96-4e38-9f92-39cfd7d82c85" />
@@ -20,7 +20,7 @@ Sobald Sie eine Quelle zum wiederholten Male zitieren, wird die Quellenangabe al
 
 Nun klicken Sie auf die Quellenangabe. Diese wird umrahmt. Auf der rechten Seite ist ein Pfeil zu erkennen, klicken Sie darauf. Ein Auswahlmenü erscheint. Klicken Sie auf die Schaltfläche "Zitat bearbeiten". (*siehe Abb. 3*)
 
-Setzten Sie einen Haken bei dem Feld "Titel" und bestätigen Sie mit "OK". (*siehe Abb. 4*) Nun wird ihre Quellenangabe in Kurzform angezeigt. (*siehe Abb. 5*)
+Setzten Sie einen Haken bei dem Feld "Titel" und bestätigen Sie mit "OK". (*siehe Abb. 4*) Nun wird Ihre Quellenangabe in Kurzform angezeigt. (*siehe Abb. 5*)
 
 <p align="center">
 <img width="680" alt="MS Word Zitat bearbeiten" src="https://github.com/user-attachments/assets/df9a836a-dc71-4b65-998b-b3c81b6325fa" />
