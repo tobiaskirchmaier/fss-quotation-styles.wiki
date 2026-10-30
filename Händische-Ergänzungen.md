@@ -1,6 +1,6 @@
 ## 1 indirekte Zitationen
 
-Bei indirekten Zitationen, sprich bei der Quellenangabe von Textabschnitten, welche in eigenen Worten formuliert wurden, wird in der Fußnote händisch ´Vgl.´ eingetragen, gefolgt von der Quelle (Schaltfläche "Zitat einfügen").
+Bei indirekten Zitationen, sprich bei der Quellenangabe von Textabschnitten, welche in eigenen Worten formuliert wurden, wird in der Fußnote händisch `Vgl.` eingetragen, gefolgt von der Quelle (Schaltfläche "Zitat einfügen").
 
 ## 2 Unmittelbare Wiederverwendung
 
