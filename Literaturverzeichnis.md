@@ -51,5 +51,54 @@ Es hat sich ein Dialogfenster "Template ändern" geöffnet. Dort können Sie jeg
 <p align="center">
 <img width="680" alt="MS Word Template bearbeiten" src="https://github.com/user-attachments/assets/646b9a4c-87af-422b-ad31-30db924fbad0" />
 <br />
-<sub>Abbildung 5: Standard Template bearbeiten</sub>
+<sub>Abbildung 6: Standard Template bearbeiten</sub>
 </p>
+
+## 4 Gliederung des Literaturverzeichnisses
+
+Das automatisiert generierte Literaturverzeichnis wird automatisch in die Unterüberschriften "Primärquellen", "Sekundärliteratur" und "Internet- und mediale Quellen" gegliedert.
+
+### 4.1 Primärquellen
+
+Primärquellen sind Quellen, welche Informationen aus erster Hand bereitstellen, so z. B. von Augenzeugen. Standardmäßig werden alle Quellen, welche nicht dem Typ *Internet- und mediale Quellen* zugeordnet werden können, der *Sekundärliteratur* zugeordnet.
+
+Um eine Quelle als Primärquelle zu definieren, fügen Sie bei der Bearbeitung Ihrer Quelle in das Feld "Kommentare" das Schlüsselwort "Primärquelle" ein. (*siehe Abb. 7*) Setzten Sie einen Haken bei "Alle Literaturverzeichnisfelder anzeigen", um das Feld "Kommentare" sichtbar zu machen. Ihre Quelle wird im Literaturverzeichnis nun unter *Primärquellen* gelistet.
+
+<p align="center">
+<img width="680" alt="MS Word Primärquelle" src="https://github.com/user-attachments/assets/2f239869-6ed2-4d7e-9d63-13ab2a42368d" />
+<br />
+<sub>Abbildung 7: Kommentare Primärquelle</sub>
+</p>
+
+### 4.2 Sekundärliteratur
+
+Unter Sekundärliteratur sind Quellen zu verstehen, welche sich auf Primärliteratur beziehen. Standardmäßig werden alle Quellen, welche nicht dem Typ *Internet- und mediale Quellen* zugeordnet werden können, unter *Sekundärliteratur* gelistet. Nachfolgende Tabelle zeigt eine Liste aller Quellentypen, welche standardmäßig der Sekundärliteratur zugeordnet werden.
+
+| Nummer | Quellentyp | ID |
+| :---: | :---: | :---: |
+| 1 | Buch | Book |
+| 2 | Buchabschnitt | BookSection |
+| 3 | Zeitungsartikel | JournalArticle |
+| 4 | Artikel in einer Zeitschrift | ArticleInAPeriodical |
+| 5 | Konferenzprotokoll | ConferenceProceedings |
+| 6 | Bericht | Report |
+| 7 | Kunst | Art |
+| 8 | Aufführung | Performance |
+| 9 | Interview | Interview |
+| 10 | Patent | Patent |
+| 11 | Fall | Case |
+| 12 | Verschiedenes | Misc |
+
+<sub>Tabelle 1: Standardquellentypen der Sekundärliteratur</sub>
+
+### 4.3 Internet- und mediale Quellen
+
+Quellen mit nachfolgenden Quellentypen werden automatisch unter *Internet- und mediale Quellen* gelistet. Diese Quellen können nicht unter *Primärquellen* oder unter *Sekundärliteratur* eingeordnet werden.
+
+| Nummer | Quellentyp | ID |
+| :---: | :---: | :---: |
+| 1 | Website | InternetSite |
+| 2 | Dokument von Website | DocumentFromInternetSite |
+| 3 | Elektronische Quelle | ElectronicSource |
+| 4 | Tonaufnahme | SoundRecording |
+| 5 | Film | Film |
