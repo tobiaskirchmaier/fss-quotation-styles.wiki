@@ -74,31 +74,18 @@ Um eine Quelle als Primärquelle zu definieren, fügen Sie bei der Bearbeitung I
 
 Unter Sekundärliteratur sind Quellen zu verstehen, welche sich auf Primärliteratur beziehen. Standardmäßig werden alle Quellen, welche nicht dem Typ *Internet- und mediale Quellen* zugeordnet werden können, unter *Sekundärliteratur* gelistet. Nachfolgende Tabelle zeigt eine Liste aller Quellentypen, welche standardmäßig der Sekundärliteratur zugeordnet werden.
 
-| Nummer | Quellentyp | ID |
-| :---: | :---: | :---: |
-| 1 | Buch | Book |
-| 2 | Buchabschnitt | BookSection |
-| 3 | Zeitungsartikel | JournalArticle |
-| 4 | Artikel in einer Zeitschrift | ArticleInAPeriodical |
-| 5 | Konferenzprotokoll | ConferenceProceedings |
-| 6 | Bericht | Report |
-| 7 | Kunst | Art |
-| 8 | Aufführung | Performance |
-| 9 | Interview | Interview |
-| 10 | Patent | Patent |
-| 11 | Fall | Case |
-| 12 | Verschiedenes | Misc |
-
+<p align="center">
+<img width="680" alt="Tabelle der Sekundärquellentypen" src="https://github.com/user-attachments/assets/eb3c89b0-ae9d-4ab6-9695-e419f6f99428" />
+<br />
 <sub>Tabelle 1: Standardquellentypen der Sekundärliteratur</sub>
+</p>
 
 ### 4.3 Internet- und mediale Quellen
 
 Quellen mit nachfolgenden Quellentypen werden automatisch unter *Internet- und mediale Quellen* gelistet. Diese Quellen können nicht unter *Primärquellen* oder unter *Sekundärliteratur* eingeordnet werden.
 
-| Nummer | Quellentyp | ID |
-| :---: | :---: | :---: |
-| 1 | Website | InternetSite |
-| 2 | Dokument von Website | DocumentFromInternetSite |
-| 3 | Elektronische Quelle | ElectronicSource |
-| 4 | Tonaufnahme | SoundRecording |
-| 5 | Film | Film |
+<p align="center">
+<img width="680" alt="Tabelle der Medienquellentypen" src="https://github.com/user-attachments/assets/b579ec1d-67b7-400b-9033-d7874dc643a7" />
+<br />
+<sub>Tabelle 2: Standardquellentypen der medialen Quellen</sub>
+</p>
